@@ -50,7 +50,7 @@ export default function CurrencyConverter({ totalUSD }) {
      rounded-2xl p-5">
             <h2 className="text-lg font-bold text-white mb-4 
             flex items-center gap-2">
-                <span>🔄
+                <span>
                 </span> Currency Converter
             </h2>
 
